@@ -1,14 +1,12 @@
 <!--
 SYNC IMPACT REPORT
 ==================
-Version change: N/A → 1.0.0 (initial)
-Modified principles: N/A (initial constitution)
+Version change: 1.0.0 → 1.1.0
+Modified principles: None
 Added sections:
-  - Core Principles (5 principles)
-  - Technical Standards
-  - Development Workflow
-  - Governance
-Removed sections: N/A
+  - VI. YAGNI (You Aren't Gonna Need It)
+  - VII. Best Simple System for Now
+Removed sections: None
 Templates requiring updates:
   - .specify/templates/plan-template.md ✅ compatible (generic template)
   - .specify/templates/spec-template.md ✅ compatible (generic template)
@@ -85,6 +83,32 @@ Documentation is a first-class deliverable:
 **Rationale**: Excellent documentation reduces support burden and increases
 adoption. Typespecs enable static analysis and IDE support.
 
+### VI. YAGNI (You Aren't Gonna Need It)
+
+Features MUST NOT be implemented until they are actually needed:
+
+- Do NOT add functionality based on speculative future requirements
+- Do NOT create abstractions for hypothetical use cases
+- Do NOT add configuration options "just in case"
+- Every feature MUST have a concrete, immediate use case justifying its existence
+- When in doubt, leave it out—adding later is easier than removing
+
+**Rationale**: Premature features add maintenance burden, increase complexity, and often
+prove unnecessary. Deferred features can be designed with real requirements in hand.
+
+### VII. Best Simple System for Now
+
+Always choose the simplest solution that meets current requirements:
+
+- Prefer direct implementations over abstractions until patterns emerge
+- Do NOT introduce indirection layers (interfaces, factories, registries) preemptively
+- Three similar code blocks are acceptable; abstract only when a fourth emerges
+- Configuration MUST be minimal—hardcode values until variability is proven necessary
+- Complexity MUST be justified by concrete requirements, not architectural aesthetics
+
+**Rationale**: Simple systems are easier to understand, test, debug, and modify. Complexity
+should be earned through proven need, not anticipated through speculation.
+
 ## Technical Standards
 
 This section defines the technical constraints and conventions for the project.
@@ -148,4 +172,4 @@ All contributions MUST comply with these principles.
 - Violations MUST be documented in Complexity Tracking if justified
 - Unjustified violations MUST be rejected
 
-**Version**: 1.0.0 | **Ratified**: 2026-01-12 | **Last Amended**: 2026-01-12
+**Version**: 1.1.0 | **Ratified**: 2026-01-12 | **Last Amended**: 2026-01-12
