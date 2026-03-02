@@ -35,3 +35,8 @@ kv_store-*.tar
 # Claude Code local settings
 .claude/*.local.*
 
+
+# Gas Town (added by gt)
+.runtime/
+.claude/commands/
+.logs/
