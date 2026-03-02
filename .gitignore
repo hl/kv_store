@@ -22,3 +22,16 @@ erl_crash.dump
 # Ignore package tarball (built via "mix hex.build").
 kv_store-*.tar
 
+# Environment files
+.env
+.env.*
+
+# Editor/IDE
+.DS_Store
+.idea/
+*.swp
+*.swo
+
+# Claude Code local settings
+.claude/*.local.*
+
